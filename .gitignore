@@ -33,5 +33,7 @@ yarn-error.log*
 assets/preview/*
 
 # local documentation
-/docs/
+/docs/*
+!/docs/ALGORITHMS.md
+!/docs/BENCHMARKS.md
 /native/README.md

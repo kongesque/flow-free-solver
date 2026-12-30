@@ -19,3 +19,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Exception: the C solver is not covered by the MIT License above. It is adapted
+from Matt Zucker's flow_solver (https://github.com/mzucker/flow_solver) and is
+licensed under CC BY-NC 2.0, for non-commercial use only
+(https://creativecommons.org/licenses/by-nc/2.0/). This applies to:
+
+- all files in native/
+- public/wasm/flow_solver_c.mjs and public/wasm/flow_solver_c.wasm
+- src/solver/logic/heuristic-solver.ts
