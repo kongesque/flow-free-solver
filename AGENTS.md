@@ -21,7 +21,7 @@ Use Node.js 24 LTS (`.nvmrc`) and npm. Use `npm ci` for reproducible installs; u
 `package-lock.json` with intentional dependency changes. The project uses ESM,
 React, TypeScript, Vite, and Tailwind's Vite plugin. Do not restore CRA configuration.
 
-Read `README.md` before changing the Wasm build. CI pins Emscripten to the version
+Read `CONTRIBUTING.md` before changing the Wasm build. CI pins Emscripten to the version
 in `.emscripten-version`. The `EMCC` environment variable can select a compiler.
 The build defaults `EM_NODE_JS` to the active Node executable and respects an
 explicit override; keep Emscripten aligned with the selected project runtime.
@@ -43,7 +43,7 @@ Run `npm run check` before finishing implementation changes. It recompiles C,
 checks its puzzle corpus, runs unit tests and TypeScript checks, builds the web
 app, and runs Chromium tests against that production build. Install Chromium with
 `npx playwright install chromium` if missing. For worker or asset path changes,
-also test development and a subpath build as documented in `README.md`.
+also test development and a subpath build as documented in `CONTRIBUTING.md`.
 Check `npm audit` after dependency updates.
 
 Browser tests should exercise real workers and modules. Validate full-board
